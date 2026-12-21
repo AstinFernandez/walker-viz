@@ -47,6 +47,13 @@ If the container already exists, start it with `sudo docker start -ai tg2-rviz`.
 ros2 launch ./viz2.launch.py
 ```
 
+## Demo
+
+| Walker | RViz2 |
+|---|---|
+| ![Walker, pose 1](Images/live_image_1.jpeg) | ![RViz2, pose 1](Images/Screenshot_1.png) |
+| ![Walker, pose 2](Images/live_image_2.jpeg) | ![RViz2, pose 2](Images/Screenshot_2.png) |
+
 ## References
 
 - [ROS 2 Humble: creating a launch file](https://docs.ros.org/en/humble/Tutorials/Intermediate/Launch/Creating-Launch-Files.html)
