@@ -5,10 +5,11 @@
     <transport_descriptor>
       <transport_id>udp_only</transport_id>
       <type>UDPv4</type>
-      <sendBufferSize>4194304</sendBufferSize>
-      <receiveBufferSize>4194304</receiveBufferSize>
+      <sendBufferSize>33554432</sendBufferSize>
+      <receiveBufferSize>33554432</receiveBufferSize>
+      <maxInitialPeersRange>20</maxInitialPeersRange>
       <interfaceWhiteList>
-        <address>192.168.41.5</address>
+        <address>host_n</address>
       </interfaceWhiteList>
     </transport_descriptor>
   </transport_descriptors>
@@ -21,10 +22,10 @@
       </userTransports>
       <builtin>
         <initialPeersList>
-          <locator><udpv4><address>192.168.41.1</address></udpv4></locator>
-          <locator><udpv4><address>192.168.41.2</address></udpv4></locator>
-          <locator><udpv4><address>192.168.41.3</address></udpv4></locator>
-          <locator><udpv4><address>192.168.41.5</address></udpv4></locator>
+          <locator><udpv4><address>host_1</address></udpv4></locator>
+          <locator><udpv4><address>host_2</address></udpv4></locator>
+          <locator><udpv4><address>host_3</address></udpv4></locator>
+          <locator><udpv4><address>host_n</address></udpv4></locator>
         </initialPeersList>
       </builtin>
     </rtps>
